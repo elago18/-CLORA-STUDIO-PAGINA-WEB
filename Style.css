@@ -1,0 +1,286 @@
+*{ 
+   margin:0; 
+   padding:0; 
+   box-sizing:border-box; 
+} 
+ 
+body{ 
+   font-family:'Montserrat', sans-serif; 
+   background:#F8F3EE; 
+   color:#3F3128; 
+   line-height:1.7; 
+} 
+ 
+h1,h2,h3{ 
+   font-family:'Cormorant Garamond', serif; 
+} 
+ 
+nav{ 
+   display:flex; 
+   justify-content:space-between; 
+   align-items:center; 
+   padding:30px 80px; 
+} 
+ 
+.logo{ 
+   font-size:28px; 
+   letter-spacing:2px; 
+   font-weight:600; 
+} 
+ 
+nav ul{ 
+   display:flex; 
+   gap:30px; 
+   list-style:none; 
+} 
+ 
+nav a{ 
+   text-decoration:none; 
+   color:#3F3128; 
+   font-size:14px; 
+} 
+ 
+.hero{ 
+   min-height:100vh; 
+   background:linear-gradient(rgba(248,243,238,0.6), rgba(248,243,238,0.7)), url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1400&auto=format&fit=crop'); 
+   background-size:cover; 
+   background-position:center; 
+} 
+ 
+.hero-content{ 
+   max-width:700px; 
+   padding:120px 80px; 
+} 
+ 
+.hero-content h1{ 
+   font-size:85px; 
+   line-height:0.95; 
+   margin-bottom:25px; 
+} 
+ 
+.hero-content p{ 
+   max-width:500px; 
+   margin-bottom:30px; 
+   font-size:17px; 
+} 
+ 
+button{ 
+   padding:15px 35px; 
+   border:none; 
+   background:#C9A98A; 
+   color:white; 
+   cursor:pointer; 
+   border-radius:40px; 
+   font-size:15px; 
+   transition:0.3s; 
+} 
+ 
+button:hover{ 
+   background:#B38C69; 
+} 
+ 
+section{ 
+   padding:100px 80px; 
+} 
+ 
+.section-title{ 
+   text-align:center; 
+   margin-bottom:60px; 
+} 
+ 
+.subtitle{ 
+   color:#B38C69; 
+   text-transform:uppercase; 
+   letter-spacing:2px; 
+   font-size:13px; 
+} 
+ 
+.section-title h2{ 
+   font-size:55px; 
+   margin-top:10px; 
+} 
+ 
+.quote-section{ 
+   display:grid; 
+   grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); 
+   gap:20px; 
+   padding:60px 80px; 
+} 
+ 
+.quote-card{ 
+   background:white; 
+   padding:40px; 
+   border-radius:25px; 
+   text-align:center; 
+   box-shadow:0 5px 20px rgba(0,0,0,0.05); 
+} 
+ 
+.quote-card h2{ 
+   font-size:35px; 
+} 
+ 
+.about{ 
+   background:#EFE4DA; 
+} 
+ 
+.about-text{ 
+   max-width:700px; 
+} 
+ 
+.about h2{ 
+   font-size:60px; 
+   margin:15px 0; 
+} 
+ 
+.service-grid, 
+.product-grid, 
+.blog-grid, 
+.testimonial-grid{ 
+   display:grid; 
+   grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); 
+   gap:25px; 
+} 
+ 
+.card, 
+.product-card, 
+.blog-card, 
+.testimonial-card{ 
+   background:white; 
+   padding:35px; 
+   border-radius:25px; 
+   box-shadow:0 5px 20px rgba(0,0,0,0.04); 
+   transition:0.3s; 
+} 
+ 
+.card:hover, 
+.product-card:hover, 
+.blog-card:hover, 
+.testimonial-card:hover{ 
+   transform:translateY(-5px); 
+} 
+ 
+.card h3, 
+.blog-card h3{ 
+   font-size:30px; 
+   margin-bottom:10px; 
+} 
+ 
+.product-card{ 
+   text-align:center; 
+   font-size:22px; 
+   font-family:'Cormorant Garamond', serif; 
+} 
+ 
+.community{ 
+   background:#3F3128; 
+   color:white; 
+   text-align:center; 
+} 
+ 
+.community h2, 
+.booking h2{ 
+   font-size:60px; 
+   margin:15px 0; 
+} 
+ 
+.blog{ 
+   background:#F2ECE5; 
+} 
+ 
+.booking{ 
+   text-align:center; 
+} 
+ 
+.socials{ 
+   display:flex; 
+   justify-content:center; 
+   gap:30px; 
+} 
+ 
+.socials a{ 
+   text-decoration:none; 
+   color:#3F3128; 
+   font-size:18px; 
+} 
+ 
+footer{ 
+   background:#1E1B18; 
+   color:white; 
+   text-align:center; 
+   padding:40px; 
+} 
+ 
+footer h2{ 
+   font-size:45px; 
+} 
+ 
+.modal{ 
+   display:none; 
+   position:fixed; 
+   z-index:1000; 
+   left:0; 
+   top:0; 
+   width:100%; 
+   height:100%; 
+   background:rgba(0,0,0,0.5); 
+} 
+ 
+.modal-content{ 
+   background:white; 
+   width:90%; 
+   max-width:500px; 
+   margin:8% auto; 
+   padding:40px; 
+   border-radius:25px; 
+   position:relative; 
+} 
+ 
+.close{ 
+   position:absolute; 
+   top:20px; 
+   right:25px; 
+   font-size:30px; 
+   cursor:pointer; 
+} 
+ 
+.modal-content input, 
+.modal-content textarea{ 
+   width:100%; 
+   padding:15px; 
+   margin:15px 0; 
+   border:1px solid #ddd; 
+   border-radius:15px; 
+} 
+ 
+@media(max-width:768px){ 
+ 
+   nav{ 
+       flex-direction:column; 
+       gap:20px; 
+       padding:30px; 
+   } 
+ 
+   nav ul{ 
+       flex-wrap:wrap; 
+       justify-content:center; 
+   } 
+ 
+   .hero-content{ 
+       padding:80px 30px; 
+   } 
+ 
+   .hero-content h1{ 
+       font-size:55px; 
+   } 
+ 
+   section{ 
+       padding:80px 30px; 
+   } 
+ 
+   .section-title h2, 
+   .about h2, 
+   .community h2, 
+   .booking h2{ 
+       font-size:40px; 
+   } 
+} 
